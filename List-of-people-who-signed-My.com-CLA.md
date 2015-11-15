@@ -6,3 +6,4 @@
 * hybridOL
 * R3gi
 * smellman
+* easz
