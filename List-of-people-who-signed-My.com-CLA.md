@@ -9,3 +9,4 @@
 * easz
 * kw217
 * yanncoupin
+* halonsoluis
