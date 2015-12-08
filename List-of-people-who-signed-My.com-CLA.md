@@ -2,12 +2,12 @@
 
 * AMDmi3
 * andrewshadura
+* easz
 * felixinx
+* halonsoluis
 * hybridOL
+* kw217
 * R3gi
 * smellman
-* easz
-* kw217
-* yanncoupin
-* halonsoluis
 * stangls
+* yanncoupin
