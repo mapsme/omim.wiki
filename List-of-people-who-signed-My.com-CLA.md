@@ -10,3 +10,4 @@
 * kw217
 * yanncoupin
 * halonsoluis
+* stangls
