@@ -7,6 +7,7 @@
 * halonsoluis
 * hybridOL
 * kw217
+* manucheri
 * R3gi
 * smellman
 * stangls
