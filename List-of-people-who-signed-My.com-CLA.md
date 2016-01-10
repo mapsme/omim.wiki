@@ -1,5 +1,7 @@
 (Sorted GitHub nicknames; does not include My.com employees, who are marked "Owner" and "Collaborator")
 
+[My.com contribution agreement](http://maps.me/cla/)
+
 * AMDmi3
 * andrewshadura
 * easz
