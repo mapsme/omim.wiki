@@ -4,6 +4,7 @@
 
 * AMDmi3
 * andrewshadura
+* bak1an
 * easz
 * felixinx
 * halonsoluis
