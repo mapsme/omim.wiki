@@ -2,4 +2,4 @@
 
 [How to edit and add translations into categories.txt file](https://github.com/mapsme/omim/wiki/categories.txt)
 
-[Voice Directions translations](https://github.com/mapsme/omim/tree/master/sound/tts)
+[Voice Directions translations](https://github.com/mapsme/omim/wiki/Voice-Directions-translations-guide)
