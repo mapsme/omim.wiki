@@ -1,6 +1,6 @@
 # Changing voice directions translations #
 
-This article describe how to edit translations for voice directions.
+This article describes how to edit translations for voice directions.
 
 ## Abstract. ##
 MAPS.ME uses for voice direction guidance TTS (Text To Speech) subsystems of iOS and Android. So to change voice direction guidance it's enough to change its translation in a text file and regenerate some other files.
@@ -8,8 +8,8 @@ MAPS.ME uses for voice direction guidance TTS (Text To Speech) subsystems of iOS
 ## How to create PR with improved voice directions translations? ##
 
 If you want to improve voice directions translations you need:
-* Edit https://github.com/mapsme/omim/tree/master/sound/tts/sound.csv file
-* Generate some files by running https://github.com/mapsme/omim/tree/master/tools/sound/generate_sound_localizations.sh
-* Check that everything's works correctly
-* Create a PR with 3 commits: (a) sound.csv (b) sound.txt (c) the other files (It should be some json files)
+* To edit https://github.com/mapsme/omim/tree/master/sound/tts/sound.csv file
+* To generate some files by running https://github.com/mapsme/omim/tree/master/tools/sound/generate_sound_localizations.sh
+* To check that everything works correctly
+* To create a PR with 3 commits: (a) sound.csv (b) sound.txt (c) the other files (It should be some json files)
 
