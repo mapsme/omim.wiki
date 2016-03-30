@@ -17,5 +17,6 @@
 * R3gi
 * sanderd17
 * smellman
+* stalehard
 * stangls
 * yanncoupin
