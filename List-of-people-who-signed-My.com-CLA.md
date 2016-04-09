@@ -10,12 +10,14 @@
 * felixinx
 * halonsoluis
 * hybridOL
+* jiazheng0609
 * k1wiosm
 * kw217
 * malenki
 * manucheri
 * matoken
 * R3gi
+* rugk
 * sanderd17
 * smellman
 * stalehard
