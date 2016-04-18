@@ -4,6 +4,7 @@
 
 * AMDmi3
 * andrewshadura
+* Atalanttore
 * bak1an
 * claudiush
 * easz
