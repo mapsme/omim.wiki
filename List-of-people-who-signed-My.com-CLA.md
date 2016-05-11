@@ -17,6 +17,7 @@
 * malenki
 * manucheri
 * matoken
+* nighto
 * R3gi
 * rugk
 * sanderd17
