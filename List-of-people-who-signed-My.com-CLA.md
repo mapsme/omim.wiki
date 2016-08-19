@@ -9,6 +9,7 @@
 * claudiush
 * easz
 * felixinx
+* fijemax
 * halonsoluis
 * hybridOL
 * jiazheng0609
