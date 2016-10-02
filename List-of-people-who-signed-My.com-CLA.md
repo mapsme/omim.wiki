@@ -8,6 +8,7 @@
 * bak1an
 * claudiush
 * Domon
+* Dushistov
 * easz
 * felixinx
 * fijemax
