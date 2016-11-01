@@ -6,6 +6,7 @@
 * andrewshadura
 * Atalanttore
 * bak1an
+* chipp
 * claudiush
 * Domon
 * Dushistov
