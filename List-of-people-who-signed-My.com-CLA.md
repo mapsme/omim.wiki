@@ -6,6 +6,7 @@
 * andrewshadura
 * Atalanttore
 * bak1an
+* bonix-git
 * chipp
 * claudiush
 * Domon
