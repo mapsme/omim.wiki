@@ -11,4 +11,5 @@ In the **beta** build, logging is enabled by default.
 In the **debug** build, logs are written to the system **logcat**.
 
 **Important note:** a max size of each log file is 3 mb. When limit is reached, the writing begins from the start.
+
 **Important note:** an implicit search command **?enableLogging** was chosen to enable logging, because this setting is supposed to be used in special/debug cases, **not for regular user**.
