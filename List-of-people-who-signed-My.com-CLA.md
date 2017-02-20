@@ -3,6 +3,7 @@
 [My.com contribution agreement](http://maps.me/cla/)
 
 * AMDmi3
+* akinnune
 * andrewshadura
 * Atalanttore
 * bak1an
