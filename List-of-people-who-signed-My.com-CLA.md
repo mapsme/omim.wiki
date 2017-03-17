@@ -7,6 +7,7 @@
 * andrewshadura
 * Atalanttore
 * bak1an
+* berolinux
 * bonix-git
 * chipp
 * claudiush
