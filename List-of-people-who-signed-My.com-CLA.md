@@ -42,5 +42,6 @@
 * smellman
 * stalehard
 * stangls
+* walkingtohorizonvp
 * yanncoupin
 * yuryleb
