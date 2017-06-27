@@ -14,4 +14,4 @@ In the **debug** build, logs are written to the system **logcat**.
 
 **Important note:** an implicit search command **?enableLogging** was chosen to enable logging, because this setting is supposed to be used in special/debug cases, **not for regular user**.
 
-**Core messages** are logged with **MapsmeCore** tag.
+**Core messages** are logged with **MapsmeCore** tag. Messages with log level INFO and higer are written into LogCat. Other messages are written either to file or completely into LogCat depending on a build type.
