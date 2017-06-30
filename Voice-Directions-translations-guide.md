@@ -17,10 +17,9 @@ If you don't have some of the tools please install them.
 
 **Update sound texts**
 
-If you want to improve voice directions translations you need:
-* To edit https://github.com/mapsme/omim/tree/master/sound/tts/sound.csv file
-* To generate some files by running https://github.com/mapsme/omim/tree/master/tools/sound/generate_sound_localizations.sh
-* To revert changes in languages.hpp (Just run git checkout HEAD sound/tts/languages.hpp)
-* To check that everything works correctly
-* To create a PR with 3 commits: (a) sound.csv (b) sound.txt (c) the other files (It should be some json files)
+If you want to improve voice directions translations:
+* Edit https://github.com/mapsme/omim/tree/master/data/sound.txt file
+* Generate some files by running https://github.com/mapsme/omim/tree/master/tools/unix/generate_localizations.sh
+* Check that everything works correctly
+* Create a PR with two commits: (a) sound.txt (b) generated json files
 
