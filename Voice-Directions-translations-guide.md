@@ -7,19 +7,11 @@ MAPS.ME uses for voice direction guidance TTS (Text To Speech) subsystems of iOS
 
 ## How to create PR with improved voice directions translations? ##
 
-**Preliminary steps**
+To edit sound text file you need python 2.x and ruby 2.x.
 
-To edit sound text file you need:
-* To have python 2.x;
-* To have Ruby 2.x; 
-* To have Twine;
-If you don't have some of the tools please install them.
-
-**Update sound texts**
-
-If you want to improve voice directions translations:
-* Edit https://github.com/mapsme/omim/tree/master/data/sound.txt file
-* Generate some files by running https://github.com/mapsme/omim/tree/master/tools/unix/generate_localizations.sh
+* Edit `omim/data/sound.txt` file and edit/add strings
+* If you added any new languages, do `mkdir omim/data/sound-strings/LANGCODE.json` and add languages to `omim/platform/languages.hpp`
+* Generate some files by running `omim/tools/unix/generate_localizations.sh`
 * Check that everything works correctly
-* Create a PR with two commits: (a) sound.txt (b) generated json files
+* Create a PR with two commits: (a) sound.txt (b) generated json files (c) optional — with `languages.hpp`
 
