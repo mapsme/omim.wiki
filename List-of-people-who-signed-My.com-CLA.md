@@ -51,5 +51,6 @@
 * stalehard
 * stangls
 * walkingtohorizonvp
+* xkuznetsova
 * yanncoupin
 * yuryleb
