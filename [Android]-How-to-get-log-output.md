@@ -1,4 +1,4 @@
-In order to get logs from **release** you should:
+![asdf](https://s.mail.ru/XbQo/hUGNG4wJD)In order to get logs from **release** you should:
 
 1. Go to the search and type **?enableLogging** command in the search field. That command makes setting "Enable logging" visible for a user - ![](https://s.mail.ru/XbQo/hUGNG4wJD)
 2. After that, a user can enable or disable logging.
