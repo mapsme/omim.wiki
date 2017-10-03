@@ -1,10 +1,9 @@
 In order to get logs from **release** you should:
 
-1. Go to the search and type **?enableLogging** command in the search field. That command makes setting "Enable logging" visible for a user - 
-![](https://s.mail.ru/XbQo/hUGNG4wJD)
+1. Go to the search and type **?enableLogging** command in the search field. That command makes setting "Enable logging" visible for a user - https://s.mail.ru/XbQo/hUGNG4wJD.
 2. After that, a user can enable or disable logging.
-3. All log files are located in the external storage of the app, i.e. /sdcard/Android/data/com.mapswithme.maps.pro.*/files/logs/ - http://clip2net.com/s/3HCw6yA.
-4. Besides the log folder, there you can find a zip archive - http://clip2net.com/s/3HCwtkk. A log folder is **zipped each time** when the **app goes to the background**.
+3. All log files are located in the external storage of the app, i.e. /sdcard/Android/data/com.mapswithme.maps.pro.*/files/logs/ - https://s.mail.ru/rMCi/6FgSgfSMp.
+4. Besides the log folder, there you can find a zip archive. A log folder is **zipped each time** when the **app goes to the background**.
 5. If you want to hide log setting, type **?disableLogging** command in the search field. Once after that, logging will be disabled and setting will be gone.
 
 In the **beta** build, logging is enabled by default.
