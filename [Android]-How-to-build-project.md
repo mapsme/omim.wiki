@@ -1,4 +1,4 @@
-First of all, you have to install these**** required components: 
+First of all, you have to install these required components: 
 
 **Android SDK, NDK** (now, it's 13b version, but the new one should work as well), **CMake** (only from android sdk manager, because **android uses its own/custom Cmake implementation**), **LLDB** (if you want to be able to debug native code).
 
