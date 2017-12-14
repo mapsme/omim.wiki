@@ -6,7 +6,7 @@ After all required components are installed do these steps:
 1. Clone or download MapsMe code from the current repo.
 2. Execute the script **omim/tools/android/set_up_android.py** . This script creates the **local.properties** file for you where sdk/ndk paths are specified. But, you can provide the mentioned paths manually, throught **Android Studio: File->Project Structure->SDK Location**.
 3. Execute the script omim/configure.sh and follow the prompts.
-4. Execute two commands consequently:<br>
+4. Execute two commands:<br>
 `   git submodule init`<br>
    `git submodule update`
 5. To build project you have to use gradle wrapper. Wrapper downloads all needed dependencies for you. Project has a lot of configurations which you can see in build.gradle file. For example to buil Web Debug version of app you should do following command staying in **omim/android** folder:<br>
