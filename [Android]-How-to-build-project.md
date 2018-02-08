@@ -1,6 +1,6 @@
 First of all, you have to install these required components: 
 
-**Android SDK, NDK** (now, it's 13b version, but the new one should work as well), **CMake** (only from android sdk manager, because **android uses its own/custom Cmake implementation**), **LLDB** (if you want to be able to debug native code).
+**Android SDK, NDK** (now, it's r15c version, but the new one should work as well), **CMake** (only from android sdk manager, because **android uses its own/custom Cmake implementation**), **LLDB** (if you want to be able to debug native code).
 
 After all required components are installed do these steps:
 1. Clone or download MapsMe code from the current repo.
