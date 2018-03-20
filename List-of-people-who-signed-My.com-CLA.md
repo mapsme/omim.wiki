@@ -11,6 +11,7 @@
 * bonix-git
 * chipp
 * claudiush
+* dfyz
 * Domon
 * Dushistov
 * easz
