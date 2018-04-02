@@ -16,6 +16,7 @@
 * Dushistov
 * easz
 * eigenein
+* farruxx
 * felixinx
 * fijemax
 * frodrigo
