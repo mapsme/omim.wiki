@@ -48,6 +48,7 @@
 * q27913588
 * R3gi
 * razor74
+* rdoeffinger
 * robot8a
 * romanblanco
 * rugk
