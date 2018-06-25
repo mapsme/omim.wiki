@@ -59,6 +59,7 @@
 * stalehard
 * stangls
 * tbertels
+* VMironiuk
 * walkingtohorizonvp
 * xkuznetsova
 * yanncoupin
