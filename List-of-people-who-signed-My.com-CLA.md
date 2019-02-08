@@ -3,9 +3,18 @@
 [My.com contribution agreement](http://maps.me/cla/)
 
 * AMDmi3
+* Atalanttore
+* Domon
+* Dushistov
+* George210
+* Herotux
+* Lensi
+* Mannivu
+* R3gi
+* Skippern
+* VMironiuk
 * akinnune
 * andrewshadura
-* Atalanttore
 * bak1an
 * berolinux
 * bonix-git
@@ -13,8 +22,6 @@
 * claudiush
 * debyos
 * dfyz
-* Domon
-* Dushistov
 * easz
 * eigenein
 * farruxx
@@ -22,10 +29,8 @@
 * fijemax
 * frodrigo
 * fuadj
-* George210
 * grischard
 * halonsoluis
-* Herotux
 * hoschiCZ
 * hybridOL
 * ibraheem5000
@@ -38,11 +43,9 @@
 * klliuwijs
 * kokoye2007
 * kw217
-* Lensi
 * liondog
 * lokal-profil
 * malenki
-* Mannivu
 * manucheri
 * marceldallagnol
 * matoken
@@ -51,20 +54,17 @@
 * naoliv
 * nighto
 * q27913588
-* R3gi
 * razor74
 * rdoeffinger
 * robot8a
 * romanblanco
 * rugk
 * sanderd17
-* Skippern
 * smellman
 * sosha1996
 * stalehard
 * stangls
 * tbertels
-* VMironiuk
 * walkingtohorizonvp
 * xkuznetsova
 * yanncoupin
