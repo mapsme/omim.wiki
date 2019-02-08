@@ -11,6 +11,7 @@
 * bonix-git
 * chipp
 * claudiush
+* debyos
 * dfyz
 * Domon
 * Dushistov
@@ -24,6 +25,7 @@
 * George210
 * grischard
 * halonsoluis
+* Herotux
 * hoschiCZ
 * hybridOL
 * ibraheem5000
@@ -40,9 +42,11 @@
 * liondog
 * lokal-profil
 * malenki
+* Mannivu
 * manucheri
 * marceldallagnol
 * matoken
+* mnameghi
 * mohamadhosseini2121
 * naoliv
 * nighto
@@ -56,6 +60,7 @@
 * sanderd17
 * Skippern
 * smellman
+* sosha1996
 * stalehard
 * stangls
 * tbertels
