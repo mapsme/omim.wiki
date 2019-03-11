@@ -12,6 +12,7 @@
 * chipp
 * claudiush
 * debyos
+* demasterr
 * dfyz
 * Domon
 * Dushistov
@@ -45,6 +46,7 @@
 * Mannivu
 * manucheri
 * marceldallagnol
+* MarkHaakman
 * matoken
 * mnameghi
 * mohamadhosseini2121
