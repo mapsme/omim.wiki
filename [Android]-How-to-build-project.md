@@ -1,4 +1,4 @@
-The project may be build without problems only on Mac or Linux platform. **Windows OS** is no longer supported.
+The project may be built without problems only on Mac or Linux platform. **Windows OS** is no longer supported.
 
 First of all, you have to install these required components: 
 
