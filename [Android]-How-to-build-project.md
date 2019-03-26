@@ -12,7 +12,7 @@ After all required components are installed do these steps:
 `   git submodule init`<br>
    `git submodule update`
 5. To build project you have to use gradle wrapper. Wrapper downloads all needed dependencies for you. Project has a lot of configurations which you can see in build.gradle file. For example to buil Web Debug version of app you should do following command staying in **omim/android** folder:<br>
-`./gradlew assembleWebDebug` (or `./gradlew aWD` - is the short form). Also you can provide optional parameters: `-Parm32`(build only for ARM32(armeabi-v7a) arch), `-Parm32`(build only for ARM64(arm64-v8a) arch) and `-Px86`(build only for x86 arch).
+`./gradlew assembleWebDebug` (or `./gradlew aWD` - is the short form). Also you can provide optional parameters: `-Parm32`(build only for ARM32(armeabi-v7a) arch), `-Parm64`(build only for ARM64(arm64-v8a) arch) and `-Px86`(build only for x86 arch).
 6. If building is completed without errors the apk file will be found in **omim/android/build/outputs/apk** folder, if errors are encountered please let me know!
 
 
