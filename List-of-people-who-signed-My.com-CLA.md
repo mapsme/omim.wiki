@@ -34,6 +34,7 @@
 * imanmoghimiq30
 * jaller94
 * javierllorente
+* jfoucry
 * jiazheng0609
 * jleh
 * kconger
